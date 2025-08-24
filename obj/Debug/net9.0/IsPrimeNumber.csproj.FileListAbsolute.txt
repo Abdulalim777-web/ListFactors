@@ -1,0 +1,14 @@
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\bin\Debug\net9.0\IsPrimeNumber.exe
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\bin\Debug\net9.0\IsPrimeNumber.deps.json
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\bin\Debug\net9.0\IsPrimeNumber.runtimeconfig.json
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\bin\Debug\net9.0\IsPrimeNumber.dll
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\bin\Debug\net9.0\IsPrimeNumber.pdb
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.AssemblyInfoInputs.cache
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.AssemblyInfo.cs
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.csproj.CoreCompileInputs.cache
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.dll
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\refint\IsPrimeNumber.dll
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.pdb
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\IsPrimeNumber.genruntimeconfig.cache
+C:\Users\T14\OneDrive\Documents\Desktop\PROJECT\ProjectDemo\IsPrimeNumber\obj\Debug\net9.0\ref\IsPrimeNumber.dll
